@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sabores de Girón</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sabores de Girón</h1>
+    <p>Comida típica santandereana con sabor a tradición. ¡Aquí se come como en casa!</p>
+  </header>
+
+  <!-- Imagen destacada según dispositivo -->
+  <img src="mute-santandereano-1591.gif" alt="Mute santandereano" class="img-escritorio">
+  <img src="empanada-de-yuca-high-res.webp" alt="Empanadas de yuca" class="img-tablet">
+  <img src="Tradicionalarepademaizpelado.webp" alt="Arepa de maíz pelao" class="img-movil">
+
+  <!-- Sección de platos típicos -->
+  <section class="platos">
+    <div class="tarjeta">
+      <h2>Mute Santandereano</h2>
+      <p>Un clásico con maíz, carne y sabor de abuela.</p>
+    </div>
+    <div class="tarjeta">
+      <h2>Arepa de maíz pelao</h2>
+      <p>Hecha a mano, como en el fogón de Girón.</p>
+    </div>
+    <div class="tarjeta">
+      <h2>Empanadas de yuca</h2>
+      <p>Crocantes por fuera, suaves por dentro.</p>
+    </div>
+  </section>
+
+  <!-- Formulario de reservas -->
+  <form class="formulario">
+    <h2>Reserva tu mesa</h2>
+    <div class="campo">
+      <label for="nombre">Tu nombre:</label>
+      <input type="text" id="nombre" name="nombre">
+    </div>
+    <div class="campo">
+      <label for="personas">¿Cuántas personas?</label>
+      <input type="number" id="personas" name="personas">
+    </div>
+    <div class="campo">
+      <label for="mensaje">¿Algo especial que debamos saber?</label>
+      <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+    </div>
+    <div class="boton">
+      <button type="submit">Reservar ahora</button>
+    </div>
+  </form>
+
+  <!-- Pie de página (no se imprime) -->
+  <footer class="no-imprimir">
+    <p>📍 Girón, Santander | 📞 317 419 5112 </p>
+  </footer>
+</body>
+</html>

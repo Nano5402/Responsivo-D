@@ -1,0 +1,200 @@
+/* Se define el tamaño base para todo el documento */
+html {
+  font-size: 16px; /* Esto hace que 1rem equivalga a 16px */
+}
+
+/* Estilo general del cuerpo */
+body {
+  font-family: Arial, sans-serif; /* Fuente clara y fácil de leer */
+  background-color: #fff8e1; /* Fondo cálido como el ambiente del restaurante */
+  color: #333; /* Texto oscuro para buen contraste */
+  text-align: center; /* Centra los títulos y párrafos */
+  padding: 4vh 4vw; /* Espacio alrededor del contenido */
+}
+
+/* Título principal */
+h1 {
+  font-size: 2.5rem; /* Tamaño grande que se adapta al zoom */
+  color: #8b4513; /* Marrón estilo tradicional */
+  margin-bottom: 1rem; /* Espacio debajo del título */
+}
+
+/* Texto introductorio */
+p {
+  font-size: 1.2rem; /* Tamaño medio para que se lea bien */
+  margin-bottom: 2rem; /* Espacio debajo del párrafo */
+}
+
+/* Todas las imágenes se ocultan por defecto */
+.img-escritorio,
+.img-tablet,
+.img-movil {
+  display: none; /* Ocultamos todas para luego mostrar solo una según el tamaño */
+  width: 80%; /* Que no ocupen todo el ancho */
+  max-width: 600px; /* Límite para pantallas grandes */
+  height: auto; /* Mantiene proporción original */
+  border-radius: 10px; /* Bordes redondeados para que se vea más bonito */
+  box-shadow: 0 0 10px #999; /* Sombra suave para destacar la imagen */
+  margin-bottom: 4vh; /* Espacio debajo de la imagen */
+}
+
+/* Contenedor de las tarjetas de platos */
+.platos {
+  width: 100%; /* Que ocupe todo el ancho disponible */
+  overflow: hidden; /* Evita que los elementos flotantes se salgan */
+  margin-bottom: 4vh; /* Espacio debajo de la sección */
+}
+
+/* Cada tarjeta de plato típico */
+.tarjeta {
+  float: left; /* Acomoda las tarjetas una al lado de otra */
+  width: 30%; /* Aproximadamente tres por fila */
+  margin: 1.5%; /* Espacio entre tarjetas */
+  background-color: #fff; /* Fondo blanco para contraste */
+  border: 2px solid #8b4513; /* Borde marrón estilo tradicional */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 2vh; /* Espacio interno */
+  box-sizing: border-box; /* Incluye el padding en el ancho */
+  box-shadow: 0 0 10px #ccc; /* Sombra suave para que se vea elegante */
+}
+
+/* Contenedor del formulario */
+.formulario {
+  width: 90%; /* Que no ocupe todo el ancho */
+  max-width: 50rem; /* Límite para pantallas grandes */
+  margin: 0 auto; /* Centrado horizontal */
+  text-align: left; /* Alinea los campos a la izquierda */
+}
+
+/* Título del formulario */
+.formulario h2 {
+  text-align: center; /* Centra el título */
+  font-size: 2rem; /* Tamaño grande */
+  margin-bottom: 2vh; /* Espacio debajo del título */
+}
+
+/* Cada campo del formulario */
+.campo {
+  float: left; /* Acomoda los campos uno al lado del otro */
+  width: 48%; /* Dos columnas con espacio entre ellas */
+  margin: 1%; /* Separación entre campos */
+  box-sizing: border-box; /* Incluye el padding en el ancho */
+}
+
+/* Etiquetas de los campos */
+.campo label {
+  display: block; /* Que ocupe toda la línea */
+  font-weight: bold; /* Texto en negrita */
+  margin-bottom: 0.5rem; /* Espacio debajo del label */
+  font-size: 1rem; /* Tamaño estándar para etiquetas */
+}
+
+/* Estilo de los inputs y textarea */
+.campo input,
+.campo textarea {
+  width: 100%; /* Que ocupen todo el ancho del campo */
+  padding: 0.6rem; /* Espacio interno para que no se vean apretados */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 5px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño cómodo para escribir */
+}
+
+/* Botón de enviar */
+.boton {
+  clear: both; /* Evita que el botón se meta entre los campos flotantes */
+  text-align: center; /* Centra el botón */
+  margin-top: 2rem; /* Espacio arriba del botón */
+}
+
+button {
+  padding: 0.8rem 2rem; /* Espacio interno del botón */
+  background-color: #8b4513; /* Marrón estilo tradicional */
+  color: white; /* Texto blanco para contraste */
+  border: none; /* Sin borde externo */
+  border-radius: 5px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño cómodo para el texto del botón */
+  cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+/* Pie de página */
+footer {
+  margin-top: 4vh; /* Espacio arriba del pie de página */
+  font-size: 1rem; /* Tamaño estándar */
+}
+
+/* Ocultar pie de página al imprimir */
+@media print {
+  .no-imprimir {
+    display: none; /* Oculta elementos decorativos al imprimir */
+  }
+
+  body {
+    background-color: white; /* Fondo blanco para ahorrar tinta */
+    color: black; /* Texto negro para buena lectura */
+  }
+
+  h1, h2 {
+    color: black; /* Títulos en negro para impresión */
+  }
+}
+
+/* Imagen para celulares */
+@media screen and (max-width: 767px) {
+  .img-movil {
+    display: block; /* Solo se muestra esta imagen en celular */
+  }
+
+  .tarjeta {
+    float: none; /* Quita el flotado para que se apilen */
+    width: 90%; /* Que ocupen casi todo el ancho */
+    margin: 2vh auto; /* Centrado vertical */
+  }
+
+  .campo {
+    float: none; /* Apila los campos del formulario */
+    width: 100%; /* Que ocupen todo el ancho */
+    margin-bottom: 2vh; /* Espacio entre campos */
+  }
+
+  h1 {
+    font-size: 2rem; /* Título más compacto en celular */
+  }
+
+  p, label, button {
+    font-size: 1rem; /* Texto más grande para que se lea bien en celular */
+  }
+}
+
+/* Imagen para tabletas */
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .img-tablet {
+    display: block; /* Solo se muestra esta imagen en tablet */
+  }
+
+  .tarjeta {
+    width: 45%; /* Dos tarjetas por fila */
+  }
+
+  h1 {
+    font-size: 2.3rem; /* Título intermedio */
+  }
+
+  p, label, button {
+    font-size: 1.1rem; /* Texto ligeramente más grande que en escritorio */
+  }
+}
+
+/* Imagen para escritorio */
+@media screen and (min-width: 992px) {
+  .img-escritorio {
+    display: block; /* Solo se muestra esta imagen en escritorio */
+  }
+
+  h1 {
+    font-size: 2.5rem; /* Título grande para escritorio */
+  }
+
+  p, label, button {
+    font-size: 1.2rem; /* Texto cómodo para leer en monitor */
+  }
+}
